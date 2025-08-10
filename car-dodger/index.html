@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>4-Lane Car Dodger</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div id="preload">
+    <div class="loader">
+      <div class="bar-bg"><div id="progress" class="bar"></div></div>
+      <div id="progress-text">Loading... 0%</div>
+    </div>
+  </div>
+
+  <div id="game-wrapper" class="hidden">
+    <canvas id="game"></canvas>
+
+    <div id="ui">
+      <div id="scorePanel">
+        <div>Score: <span id="score">0</span></div>
+        <div>High: <span id="highscore">0</span></div>
+      </div>
+
+      <div id="touch-controls">
+        <button id="btn-left" class="touch-btn" aria-label="Left"></button>
+        <button id="btn-right" class="touch-btn" aria-label="Right"></button>
+      </div>
+
+      <div id="game-over" class="overlay hidden">
+        <div class="box">
+          <h2>Game Over</h2>
+          <p>Score: <span id="final-score">0</span></p>
+          <button id="restart">Restart</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="js/assets-loader.js"></script>
+  <script type="module" src="js/input.js"></script>
+  <script type="module" src="js/game.js"></script>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
